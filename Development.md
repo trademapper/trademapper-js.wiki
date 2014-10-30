@@ -17,7 +17,7 @@ If you want to contribute back, then please [fork our repository](https://help.g
 
 ## Getting the data
 
-We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) that you can play with.  You can download further CITES data from http://trade.cites.org/ and upload it.
+We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) - that you can play with.  You can download further CITES data from http://trade.cites.org/ and upload it.
 
 We hope to give access to other data soon.
 
