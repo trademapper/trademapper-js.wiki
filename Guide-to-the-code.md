@@ -54,6 +54,14 @@ Other code
 Reusing the code
 ----------------
 
+TradeMapper is designed so it can be included in other sites.  With your own
+HTML file, CSS and a main.js file, you can pull in the rest of TradeMapper and
+have it embedded in your own site.
+
+TODO: How to reuse
+
+### Terms of reuse
+
 Code originally written for TradeMapper is [licensed under the GPLv3](https://github.com/trademapper/trademapper-js/blob/master/LICENSE).
 
 To find the origin and licenses of code not originally written for trademapper, see the [project COPYING file](https://github.com/trademapper/trademapper-js/blob/master/COPYING.md) - this file also records which files are redistributed by trademapper and which are written for TradeMapper.
