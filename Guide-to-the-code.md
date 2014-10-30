@@ -5,11 +5,32 @@ The Javascript App
 
 The javascript is loaded using [RequireJS](http://requirejs.org/) - the [index.html](https://github.com/trademapper/trademapper-js/blob/master/trademapper/index.html) file loads require.js and tells it to use [main.js](https://github.com/trademapper/trademapper-js/blob/master/trademapper/js/main.js) which then requires/loads the other files.
 
-The app heavily uses [d3.js](http://d3js.org/) and the files are in js/d3/
+The app heavily uses [d3.js](http://d3js.org/) and those files are in `trademapper/js/d3/`
 
-### The trademapper.*.js files
+### The `trademapper.*.js` files
 
-bit about each trademapper js
+### trademapper.js 
+
+trademapper.js is the main file - it loads and configures the other trademapper files, including setting callbacks.  It is set up by calling the `init()` function which takes the following arguments:
+
+* mapId - the id of the HTML element where the map should be inserted
+* fileFormElementId - the id of the HTML element where the file form should be inserted.  (The file form is the form where you specify the file to use).
+* filterFormElementId - the id of the HTML element where the filter form should be inserted.  (The filter form allows you to filter the data once it is loaded, so only a subset of the data is displayed on the map).
+* config - an object with various other config elements.  An empty object is fine.
+
+The config has default values which can be seen in the `defaultConfig` object in `trademapper.js`.
+
+The init function also checks the URL parameters, as detailed in [[How to use Trademapper]].
+
+### trademapper.arrows.js
+
+### trademapper.csv.js
+
+### trademapper.filterform.js
+
+### trademapper.mapper.js
+
+### trademapper.route.js
 
 ### spiralTree.js
 
