@@ -9,7 +9,7 @@ databases.  The CSV data never leaves your computer when you upload it.
 
 We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) - that you can play with locally or [online](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).  You can download further CITES data from http://trade.cites.org/ and use that with TradeMapper.
 
-We hope to give access to other data soon.
+We plan to suport other data formats soon.
 
 ## Notes
 
