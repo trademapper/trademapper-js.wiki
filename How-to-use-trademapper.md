@@ -1,0 +1,1 @@
+For now see the [project readme](https://github.com/trademapper/trademapper-js/)
