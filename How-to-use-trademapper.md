@@ -11,6 +11,16 @@ We include one file in CITES format - [cites_unicorn.csv](https://raw.githubuser
 
 We plan to suport other data formats soon.
 
+## URL Parameters
+
+You can do some configuration of TradeMapper by adding URL parameters.  The ones currently used are:
+
+* arrowType - can be `plain-arrows` or `spiral-tree` - this affects how the arrows are drawn (default: `plain-arrows`)
+* maxarrowwidth - the maximum width of the arrows, in pixels (default: 25)
+* minarrowwidth - the minimum width of the arrows, in pixels (default: 1)
+* loadcsv: the URL of a CSV file to be loaded.  The csvtype parameter must also be present or this will be ignored. No default.
+* csvtype: the "type" of CSV file to be loaded.  The supported values are currently "cites", "etis" and "seizure".   The loadcsv parameter must also be present or this will be ignored.
+
 ## Notes
 
 Maybe link to the branded user guide?  Or put lots of content from the branded user guide here and that links here?
