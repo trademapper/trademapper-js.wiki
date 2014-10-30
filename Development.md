@@ -15,6 +15,12 @@ See the [github set up git page](https://help.github.com/articles/set-up-git/) i
 
 If you want to contribute back, then please [fork our repository](https://help.github.com/articles/fork-a-repo/) and then [send us a pull request](https://help.github.com/articles/using-pull-requests/).
 
+## Getting the data
+
+We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) that you can play with.  You can download further CITES data from http://trade.cites.org/ and upload it.
+
+We hope to give access to other data soon.
+
 ## Running the code
 
 For the main trademapper site, you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files and you can then [start using TradeMapper](How to use trademapper).
