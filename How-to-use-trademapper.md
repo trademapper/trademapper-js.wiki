@@ -3,10 +3,6 @@
 We host this code at http://trademapper.aptivate.org/
 You can see some [test data preloaded](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).
 
-## New title
-
-[link text](http://www.traffic.org/)
-
 ## Data
 
 Currently TradeMapper accepts data in CSV format from the CITES and ETIS
