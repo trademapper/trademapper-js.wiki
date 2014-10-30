@@ -5,7 +5,7 @@ As TradeMapper is a single page client side web app, the main things you need in
 * [git](https://help.github.com/articles/set-up-git/) - so you can get the code and contribute your changes back
 * (ideally) a basic web server - in our experience trademapper itself runs by loading the files directly from the filesystem, but the tests need a local web server to run properly.
 
-## Getting the code
+## Get the code
 
 If you just want to play with the code locally then:
 
@@ -15,13 +15,13 @@ See the [github set up git page](https://help.github.com/articles/set-up-git/) i
 
 If you want to contribute back, then please [fork our repository](https://help.github.com/articles/fork-a-repo/) and then [send us a pull request](https://help.github.com/articles/using-pull-requests/).
 
-## Getting the data
+## Get the data
 
 We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) - that you can play with.  You can download further CITES data from http://trade.cites.org/ and upload it.
 
 We hope to give access to other data soon.
 
-## Running the code
+## Run the code
 
 We host the code at http://trademapper.aptivate.org/ so you can have a quick play there.
 
