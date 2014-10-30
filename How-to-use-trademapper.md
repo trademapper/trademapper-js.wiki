@@ -21,6 +21,11 @@ You can do some configuration of TradeMapper by adding URL parameters.  The ones
 * loadcsv: the URL of a CSV file to be loaded.  The csvtype parameter must also be present or this will be ignored. No default.
 * csvtype: the "type" of CSV file to be loaded.  The supported values are currently "cites", "etis" and "seizure".   The loadcsv parameter must also be present or this will be ignored.
 
+So for example you could have:
+
+* http://trademapper.aptivate.org/?arrowType=spiral-tree&maxarrowwidth=40&minarrowwidth=2 - use the flowmap arrows and make them wider.
+* http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv - when the map loads, load the CSV at http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv as a cites CSV and display the result.
+
 ## Notes
 
 Maybe link to the branded user guide?  Or put lots of content from the branded user guide here and that links here?
