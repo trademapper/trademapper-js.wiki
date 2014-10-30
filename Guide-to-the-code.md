@@ -3,9 +3,13 @@ Trademapper is a pure client side web app - the browser downloads the HTML, CSS 
 The Javascript App
 ------------------
 
+### Overview
+
 The javascript is loaded using [RequireJS](http://requirejs.org/) - the [index.html](https://github.com/trademapper/trademapper-js/blob/master/trademapper/index.html) file loads require.js and tells it to use [main.js](https://github.com/trademapper/trademapper-js/blob/master/trademapper/js/main.js) which then requires/loads the other files.
 
 The app heavily uses [d3.js](http://d3js.org/) and those files are in `trademapper/js/d3/`
+
+The core of trademapper is in the `trademapper.*.js` files - this is where we draw the map, import and process the CSV data, produce the form to filter the data, filter the data, and draw the filtered data on the map.
 
 ### The `trademapper.*.js` files
 
