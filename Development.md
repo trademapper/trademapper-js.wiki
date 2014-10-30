@@ -1,16 +1,40 @@
 As TradeMapper is a single page client side web app, the main things you need in order to write and try out code for TradeMapper are:
 
 * a web browser - we tend to use Firefox and Chrome - though it should work on any modern web browser.
-
 * a text editor - at least with syntax highlighting
-* (and probably) a basic web server
+* [git](https://help.github.com/articles/set-up-git/) - so you can get the code and contribute your changes back
+* (ideally) a basic web server - in our experience trademapper itself runs by loading the files directly from the filesystem, but the tests need a local web server to run properly.
 
-To contribute you'll also need git so you can make commits locally and send pull requests.
+## Getting the code
 
-## Web Browser
+If you just want to play with the code locally then:
 
-We tend to use Firefox and Chrome - though it should work on any modern web browser.
+    git clone https://github.com/trademapper/trademapper-js
 
-## Text Editor
+See the [github set up git page](https://help.github.com/articles/set-up-git/) if you need help.
 
-Syntax highlighting makes
+If you want to contribute back, then please [fork our repository](https://help.github.com/articles/fork-a-repo/) and then [send us a pull request](https://help.github.com/articles/using-pull-requests/).
+
+## Running the code
+
+For the main trademapper site, you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files and you can then [start using TradeMapper](How to use trademapper).
+
+### Local web server
+
+You can also set up a local web server to serve the files on a local port.  There are many ways to do it, but here are two simple ones:
+
+#### Python web server
+
+If you have python installed (and it should be there by default on Max OS X and Linux) then you can open a terminal in the trademapper/ directory and run:
+
+   python -m SimpleHTTPServer 8080
+
+And then point your web browser at http://localhost:8080/
+
+#### Mongoose (for Windows)
+
+[Mongoose](https://code.google.com/p/mongoose/) is a simple Windows application that you can point at a directory and it will server on port 8080 - so you can view the files at http://localhost:8080/
+
+## Running Tests
+
+The tests use [QUnit](http://qunitjs.com/).  From our tests you need a local web server running for the tests to run successfully.  If you move your web server up one directory, then (if using port 8080) the tests can be run by loading http://localhost:8080/tests/test_runner.html while trademapper itself would be at http://localhost:8080/trademapper/
