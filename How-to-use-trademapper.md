@@ -1,6 +1,5 @@
 ## Getting Started
-
-We host this code at http://trademapper.aptivate.org/
+There's a hosted version at http://trademapper.aptivate.org/
 You can see some [test data preloaded](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).
 
 ## Data
