@@ -1,3 +1,9 @@
+## How we run development
+
+TradeMapper is open source and our preferred method for contributions is pull requests.  For discussion etc we have a [google group](https://groups.google.com/d/forum/trademapper).
+
+## What you need for development
+
 As TradeMapper is a single page client side web app, the main things you need in order to write and try out code for TradeMapper are:
 
 * a web browser - we tend to use Firefox and Chrome - though it should work on any modern web browser.
