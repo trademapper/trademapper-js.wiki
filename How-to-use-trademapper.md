@@ -1,6 +1,9 @@
 ## Getting Started
+
 There's a hosted version at http://trademapper.aptivate.org/.
 You can see some [test data preloaded](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).
+
+Beyond that, please view our [TradeMapper user guide](https://docs.google.com/document/d/18Jrz2NuXHWs20fOz7E8hxtmY58SApn4wDqVHQheChwA/edit?usp=sharing).
 
 ## Data
 
@@ -25,7 +28,3 @@ So for example you could have:
 
 * http://trademapper.aptivate.org/?arrowType=spiral-tree&maxarrowwidth=40&minarrowwidth=2 - use the flowmap arrows and make them wider.
 * http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv - when the map loads, load the CSV at http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv as a cites CSV and display the result.
-
-## Notes
-
-Maybe link to the branded user guide?  Or put lots of content from the branded user guide here and that links here?
