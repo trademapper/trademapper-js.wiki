@@ -9,38 +9,51 @@ The javascript is loaded using [RequireJS](http://requirejs.org/) - the [index.h
 
 The app heavily uses [d3.js](http://d3js.org/) and those files are in `trademapper/js/d3/`
 
-The core of trademapper is in the `trademapper.*.js` files - this is where we draw the map, import and process the CSV data, produce the form to filter the data, filter the data, and draw the filtered data on the map.
-
-### The `trademapper.*.js` files
+The core of trademapper is in the `trademapper.*.js` files - this is where we draw the map, import and process the CSV data, produce the form to filter the data, filter the data, and draw the filtered data on the map.  This page gives an overview of the files - there is some more detailed information at the top of each of the files.
 
 ### trademapper.js 
 
-trademapper.js is the main file - it loads and configures the other trademapper files, including setting callbacks.  It is set up by calling the `init()` function which takes the following arguments:
-
-* mapId - the id of the HTML element where the map should be inserted
-* fileFormElementId - the id of the HTML element where the file form should be inserted.  (The file form is the form where you specify the file to use).
-* filterFormElementId - the id of the HTML element where the filter form should be inserted.  (The filter form allows you to filter the data once it is loaded, so only a subset of the data is displayed on the map).
-* config - an object with various other config elements.  An empty object is fine.
-
-The config has default values which can be seen in the `defaultConfig` object in `trademapper.js`.
-
-The init function also checks the URL parameters, as detailed in [[How to use Trademapper]].
+trademapper.js is the main file - it loads and configures the other trademapper files, including setting callbacks.  It is set up by calling the `init()` function - see the file itself for details.  The config has default values which can be seen in the `defaultConfig` object in `trademapper.js`.  The init function also checks the URL parameters, as detailed in [[How to use Trademapper]].
 
 ### trademapper.arrows.js
 
+This code draws the arrows and points on the map based on the data in a RouteCollection and PointRoles.
+
 ### trademapper.csv.js
+
+This code reads in the CSV file and does aggregation and filtering of the data to convert it into a RouteCollection and PointRoles which are then used to draw the arrows.
+
+### trademapper.csv.definition.js
+
+This contains mappings for different types of CSV file that lets them be parsed into meaningful data.
 
 ### trademapper.filterform.js
 
+This code produces the form used to filter the data, and processes changes in the form
+
 ### trademapper.mapper.js
+
+This code draws the map itself and also implements the pan and zoom functionality.
 
 ### trademapper.route.js
 
+This code defines various data structures used elsewhere, including various types of Point, RolesCollection, Route and RouteCollection.
+
 ### spiralTree.js
+
+This code draws the arrows as a flowmap - so the path can start as a single path, and then sub-paths split off as the path nears its destination.
+
+### util.js
+
+A handful of utility code.
 
 ### map js files
 
 The following js files basically just contain map-related data as JSON
+
+* worldmap.js - the country borders.
+* disputedareas.js - the parts of the world claimed by more than one country.
+* countrycentre.js - a latitude/longitude point for each country in the world, indexed by the two letter country code.
 
 ### Data
 
@@ -50,6 +63,8 @@ Other code
 ----------
 
 ### Pre Processing Map Data
+
+This is in the mapdata/ directory.  The `extract_world.sh` script processes the shape files we download from http://www.naturalearthdata.com/ to convert it to geojson and then to topojson.  It needs `ogr2ogr` and `topojson` to be available if you want to run it - though you shouldn't need to run it.
 
 Reusing the code
 ----------------
