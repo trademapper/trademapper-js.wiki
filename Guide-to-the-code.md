@@ -61,12 +61,6 @@ See the page about using TradeMapper.
 
 Other code
 ----------
-### Build directory
-Please note that the assets in the ```build``` directory are compiled files and should not be directly edited. To edit styles and add or update images please edit only the corresponding source files in the ```resources``` folder and then use grunt to build the compiled files.
-
-### Grunt commands
-```grunt``` runs sass watch and image copy tasks
-
 ### Pre Processing Map Data
 
 This is in the mapdata/ directory.  The `extract_world.sh` script processes the shape files we download from http://www.naturalearthdata.com/ to convert it to geojson and then to topojson.  It needs `ogr2ogr` and `topojson` to be available if you want to run it - though you shouldn't need to run it.
