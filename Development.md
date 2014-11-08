@@ -13,7 +13,7 @@ As TradeMapper is a single page client side web app, the main things you need in
 ### Build Tools
 * **Node.js** is required to run the npm package manager. You can check if you have Node installed via the command line using ```node --version```. Otherwise, you can install Node from here: http://nodejs.org/
 * **Grunt.js** [http://gruntjs.com/] is used as a front-end task manager. To install Grunt run ```npm install -g grunt-cli``` [if npm throws errors you may need to use ```sudo npm install -g grunt-cli```]. Once you have the Grunt CLI installed globally, navigate to your trademapper root folder via the command line and run ```npm install```. This will download Trademapper's Grunt instance and other necessary packages. 
-* **Sass** Trademapper uses the Sass css pre-processor. You will need to install Sass to edit Trademapper styling  [http://sass-lang.com/install]. You can run a Sass-only watch task using ```grunt watch:sass```.
+* **Sass** Trademapper uses the Sass css pre-processor. You will need to install Sass to edit Trademapper styling  [http://sass-lang.com/install]. Sass watch currently runs on the default grunt task ```grunt```.
 
 ## Get the code
 
