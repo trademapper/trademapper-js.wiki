@@ -57,3 +57,9 @@ And then point your web browser at http://localhost:8080/
 ## Running Tests
 
 The tests use [QUnit](http://qunitjs.com/).  From our tests you need a local web server running for the tests to run successfully.  If you move your web server up one directory, then (if using port 8080) the tests can be run by loading http://localhost:8080/tests/test_runner.html while trademapper itself would be at http://localhost:8080/trademapper/
+
+### Build directory
+Please note that the assets in the ```build``` directory are compiled files and should not be directly edited. To edit styles and add or update images please edit only the corresponding source files in the ```resources``` folder and then use grunt to build the compiled files.
+
+### Grunt commands
+```grunt``` runs sass watch and image copy tasks
