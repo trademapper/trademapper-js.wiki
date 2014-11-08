@@ -11,7 +11,7 @@ As TradeMapper is a single page client side web app, the main things you need in
 * [git](https://help.github.com/articles/set-up-git/) - so you can get the code and contribute your changes back
 * (ideally) a basic web server - in our experience trademapper itself runs by loading the files directly from the filesystem, but the tests need a local web server to run properly.
 * Build Tools: 
-* Node.js is required to run the npm package manager. You can check if you have node installed via the command line using ```node --version```. Otherwise, you can install from Node here: http://nodejs.org/
+* Node.js is required to run the npm package manager. You can check if you have Node installed via the command line using ```node --version```. Otherwise, you can install Node from here: http://nodejs.org/
 * Grunt.js is used as a front-end task manager. To install Grunt run ```npm install -g grunt-cli```. Once you have the Grunt CLI installed globally, navigate to your trademapper root folder via the command line and run ```npm install```. This will download Trademapper's Grunt instance and other necessary dev tool packages.
 
 ## Get the code
