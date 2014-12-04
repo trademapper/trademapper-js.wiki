@@ -3,7 +3,7 @@
 There's a hosted version at http://trademapper.aptivate.org/.
 You can see some [test data preloaded](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).
 
-Beyond that, please view our [TradeMapper user guide](https://docs.google.com/document/d/18Jrz2NuXHWs20fOz7E8hxtmY58SApn4wDqVHQheChwA/pub?embedded=true).
+Beyond that, please view our [TradeMapper user guide](https://trademapper.github.io/trademapper-js/).
 
 ## Data
 
