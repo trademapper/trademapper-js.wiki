@@ -7,13 +7,13 @@ The Javascript App
 
 The javascript is loaded using [RequireJS](http://requirejs.org/) - the [index.html](https://github.com/trademapper/trademapper-js/blob/master/trademapper/index.html) file loads require.js and tells it to use [main.js](https://github.com/trademapper/trademapper-js/blob/master/trademapper/js/main.js) which then requires/loads the other files.
 
-The app heavily uses [d3.js](http://d3js.org/) and those files are in `trademapper/js/d3/`
+The app heavily uses [d3.js](http://d3js.org/) and those files are in `trademapper/js/lib/`
 
 The core of trademapper is in the `trademapper.*.js` files - this is where we draw the map, import and process the CSV data, produce the form to filter the data, filter the data, and draw the filtered data on the map.  This page gives an overview of the files - there is some more detailed information at the top of each of the files.
 
 ### trademapper.js 
 
-trademapper.js is the main file - it loads and configures the other trademapper files, including setting callbacks.  It is set up by calling the `init()` function - see the file itself for details.  The config has default values which can be seen in the `defaultConfig` object in `trademapper.js`.  The init function also checks the URL parameters, as detailed in [[How to use Trademapper]].
+trademapper.js is the main file - it loads and configures the other trademapper files, including setting callbacks.  It is set up by calling the `init()` function - see the file itself for details.  The config has default values which can be seen in the object in `config.js`.  The init function also checks the URL parameters, as detailed in [[How to use Trademapper]].
 
 ### trademapper.arrows.js
 
@@ -43,6 +43,8 @@ This code defines various data structures used elsewhere, including various type
 
 This code draws the arrows as a flowmap - so the path can start as a single path, and then sub-paths split off as the path nears its destination.
 
+*This functionality isn't working at the moment, but the code is left in for future improvement.*
+
 ### util.js
 
 A handful of utility code.
@@ -54,6 +56,7 @@ The following js files basically just contain map-related data as JSON
 * worldmap.js - the country borders.
 * disputedareas.js - the parts of the world claimed by more than one country.
 * countrycentre.js - a latitude/longitude point for each country in the world, indexed by the two letter country code.
+* ports.js - air and seaport data.
 
 ### Data
 
@@ -64,6 +67,10 @@ Other code
 ### Pre Processing Map Data
 
 This is in the mapdata/ directory.  The `extract_world.sh` script processes the shape files we download from http://www.naturalearthdata.com/ to convert it to geojson and then to topojson.  It needs `ogr2ogr` and `topojson` to be available if you want to run it - though you shouldn't need to run it.
+
+The `simplify_topology` script can be used to simplify topojson files so they can be loaded more efficiently.
+
+The `convert_ports_csv` script is for converting port data in CSV format into JavaScript, so that it can be searched more quickly and easily. See the top of that file for the required CSV format.
 
 Reusing the code
 ----------------
