@@ -18,7 +18,6 @@ We plan to suport other data formats soon.
 
 You can do some configuration of TradeMapper by adding URL parameters.  The ones currently used are:
 
-* arrowType - can be `plain-arrows` or `spiral-tree` - this affects how the arrows are drawn (default: `plain-arrows`)
 * maxarrowwidth - the maximum width of the arrows, in pixels (default: 25)
 * minarrowwidth - the minimum width of the arrows, in pixels (default: 1)
 * loadcsv: the URL of a CSV file to be loaded.  The csvtype parameter must also be present or this will be ignored. No default.
@@ -26,5 +25,5 @@ You can do some configuration of TradeMapper by adding URL parameters.  The ones
 
 So for example you could have:
 
-* http://trademapper.aptivate.org/?arrowType=spiral-tree&maxarrowwidth=40&minarrowwidth=2 - use the flowmap arrows and make them wider.
+* http://trademapper.aptivate.org/?maxarrowwidth=40&minarrowwidth=2 - make arrows wider.
 * http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv - when the map loads, load the CSV at http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv as a cites CSV and display the result.
