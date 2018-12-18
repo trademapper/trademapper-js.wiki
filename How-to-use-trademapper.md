@@ -25,5 +25,5 @@ You can do some configuration of TradeMapper by adding URL parameters.  The ones
 
 So for example you could have:
 
-* http://trademapper.aptivate.org/?maxarrowwidth=40&minarrowwidth=2 - make arrows wider.
-* http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv - when the map loads, load the CSV at http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv as a CITES CSV and display the result.
+* http://trademapper.co.uk/?maxarrowwidth=40&minarrowwidth=2 - make arrows wider.
+* http://trademapper.co.uk/?csvtype=cites&loadcsv=http://trademapper.co.uk/sample_data/cites/cites_unicorn.csv - load the CSV at http://trademapper.co.uk/sample_data/cites/cites_unicorn.csv as a CITES CSV and display the result.
