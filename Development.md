@@ -38,7 +38,7 @@ We host the code at http://trademapper.co.uk/ so you can have a quick play there
 
 Once you have a clone of the code (see above), copy `trademapper/js/configextra.default.js` to `trademapper/js/configextra.js` (this file configures the Google Analytics tracking ID; in development, you don't need to edit it as no analytics data is collected, but the file does need to be present).
 
-Once you've done this, you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files so you can [start using TradeMapper](How to use trademapper).
+Once you've done this, you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files so you can [start using TradeMapper](How-to-use-trademapper).
 
 ### Local web server
 
