@@ -10,7 +10,7 @@ Beyond that, please view our [TradeMapper user guide](https://trademapper.github
 Currently TradeMapper accepts data in CSV format from the CITES and ETIS
 databases.  The CSV data never leaves your computer when you upload it.
 
-We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) - that you can play with locally or [online](http://trademapper.aptivate.org/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).  You can download further CITES data from http://trade.cites.org/ and use that with TradeMapper.
+We include one file in CITES format - [cites_unicorn.csv](https://raw.githubusercontent.com/trademapper/trademapper-js/master/trademapper/sample_data/cites/cites_unicorn.csv) - that you can play with locally or [online](http://trademapper.co.uk/?csvtype=cites&loadcsv=http://trademapper.co.uk/sample_data/cites/cites_unicorn.csv).  You can download further CITES data from http://trade.cites.org/ and use that with TradeMapper.
 
 We plan to suport other data formats soon.
 
