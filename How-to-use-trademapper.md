@@ -20,8 +20,8 @@ You can do some configuration of TradeMapper by adding URL parameters.  The ones
 
 * maxarrowwidth - the maximum width of the arrows, in pixels (default: 25)
 * minarrowwidth - the minimum width of the arrows, in pixels (default: 1)
-* loadcsv: the URL of a CSV file to be loaded.  The csvtype parameter must also be present or this will be ignored. No default.
-* csvtype: the "type" of CSV file to be loaded.  The supported values are currently "cites", "etis" and "seizure".   The loadcsv parameter must also be present or this will be ignored.
+* loadcsv: the URL of a CSV file to be loaded. If csvtype is not specified, you will be prompted to specify the meaning of the columns in the CSV file. No default.
+* csvtype: the "type" of CSV file to be loaded. The supported values are currently "cites", "etis" and "seizure". The loadcsv parameter must also be present or this will be ignored.
 
 So for example you could have:
 
