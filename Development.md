@@ -34,7 +34,7 @@ We hope to give access to other data soon.
 
 ## Run the code
 
-We host the code at http://trademapper.aptivate.org/ so you can have a quick play there.
+We host the code at http://trademapper.co.uk/ so you can have a quick play there.
 
 But for trying out your changes you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files and you can then [start using TradeMapper](How to use trademapper).
 
