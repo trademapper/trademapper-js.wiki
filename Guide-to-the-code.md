@@ -68,7 +68,7 @@ Other code
 
 This is in the mapdata/ directory.  The `extract_world.sh` script processes the shape files we download from http://www.naturalearthdata.com/ to convert it to geojson and then to topojson.  It needs `ogr2ogr` and `topojson` to be available if you want to run it - though you shouldn't need to run it.
 
-The `simplify_topology` script can be used to simplify topojson files so they can be loaded more efficiently.
+The `simplify_topology` script can be used to simplify topojson files so they can be loaded more efficiently as layers.
 
 The `convert_ports_csv` script is for converting port data in CSV format into JavaScript, so that it can be searched more quickly and easily. See the top of that file for the required CSV format.
 
