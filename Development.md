@@ -36,11 +36,13 @@ We hope to give access to other data soon.
 
 We host the code at http://trademapper.co.uk/ so you can have a quick play there.
 
-But for trying out your changes you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files and you can then [start using TradeMapper](How to use trademapper).
+Once you have a clone of the code (see above), copy trademapper/js/configextra.default.js to trademapper/js/configextra.js (this file configures the Google Analytics tracking ID; in development, you don't need to edit it and no analytics data is collected).
+
+Once you've done this, you can just open the trademapper/index.html file in your web browser - it should then load all the required CSS and javascript files and you can then [start using TradeMapper](How to use trademapper).
 
 ### Local web server
 
-You can also set up a local web server to serve the files on a local port.  There are many ways to do it, but here are two simple ones:
+You can also set up a local web server to serve the files on a local port. There are many ways to do it, but here are two simple ones:
 
 #### Python web server
 
@@ -66,4 +68,8 @@ Please note that the assets in the ```build``` directory are compiled files and 
 ### Grunt commands
 ```grunt``` runs sass, watch, copy and dist tasks.
 
+#### Distributable build
+
 Running `grunt dist` will create a distributable version of the app in the `dist/` directory. To deploy the application, you should copy the files from inside the `dist/` directory to your web server's docroot (or equivalent if not using Apache).
+
+If you want to activate Google Analytics in your deployed version of the application, edit the `trademapper/js/configextra.js` file in the `dist/` directory, setting the `trackingId` variable to your Google Analytics tracking ID, before pushing that file to your web server.
