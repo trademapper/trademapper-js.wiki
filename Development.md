@@ -64,6 +64,6 @@ The tests use [QUnit](http://qunitjs.com/).  From our tests you need a local web
 Please note that the assets in the ```build``` directory are compiled files and should not be directly edited. To edit styles and add or update images please edit only the corresponding source files in the ```resources``` folder and then use grunt to build the compiled files.
 
 ### Grunt commands
-```grunt``` runs sass watch, copy and dist tasks.
+```grunt``` runs sass, watch, copy and dist tasks.
 
 Running `grunt dist` will create a distributable version of the app in the `dist/` directory. To deploy the application, you should copy the files from inside the `dist/` directory to your web server's docroot (or equivalent if not using Apache).
