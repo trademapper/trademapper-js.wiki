@@ -1,7 +1,7 @@
 ## Getting Started
 
 There's a hosted version at http://trademapper.co.uk/.
-You can see some [test data preloaded](http://trademapper.co.uk/?csvtype=cites&loadcsv=http://trademapper.aptivate.org/sample_data/cites/cites_unicorn.csv).
+You can see some [test data preloaded](http://trademapper.co.uk/?csvtype=cites&loadcsv=http://trademapper.co.uk/sample_data/cites/cites_unicorn.csv).
 
 Beyond that, please view our [TradeMapper user guide](https://trademapper.github.io/trademapper-js/).
 
